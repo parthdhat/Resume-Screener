@@ -1,0 +1,3 @@
+Name: B
+Summary: Frontend engineer specialized in React.js, TypeScript, CSS and UI design.
+Skills: JavaScript, React, HTML, CSS

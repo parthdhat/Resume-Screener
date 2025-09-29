@@ -1,0 +1,27 @@
+John Doe
+Email: john.doe@example.com
+Phone: +91-XXXXXXXXXX
+
+Objective:
+Software Development Engineer with strong experience in full-stack web development, looking to contribute to innovative projects using React and Node.js.
+
+Skills:
+- Frontend: React.js, HTML, CSS, JavaScript
+- Backend: Node.js, Express.js, REST APIs, JWT authentication
+- Databases: MySQL, MongoDB
+- Tools: Git, VS Code, Postman
+- Familiarity with AI/ML concepts and Python
+
+Experience:
+1. Web Developer Intern | XYZ Company | June 2024 – Aug 2024
+   - Built responsive web applications using React.js and Tailwind CSS
+   - Developed RESTful APIs with Node.js and Express
+   - Implemented user authentication using JWT
+   - Connected frontend with MySQL and MongoDB databases
+
+Education:
+B.Tech in Computer Science | NIT Warangal | 2021 – 2025
+
+Projects:
+- College Placement Management System: Full-stack placement portal with React, Node.js, Express, MySQL. Implemented job posting, applications, dashboards, and JWT-based login.
+- AI Resume Ranker: Ranked resumes based on job description using TF-IDF cosine similarity.

@@ -1,0 +1,3 @@
+Name: C
+Summary: Full-stack developer familiar with Node.js, Express, SQL and building REST APIs.
+Skills: Node.js, Express, SQL, JavaScript

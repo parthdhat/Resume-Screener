@@ -1,0 +1,3 @@
+Name: A
+Summary: Python developer with experience in Flask, REST APIs, MySQL. Worked on backend services and automation.
+Skills: Python, Flask, SQL, REST, Docker
